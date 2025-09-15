@@ -14,11 +14,10 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(
   cors({
-    origin: "http://localhost:5173", // Must match frontend origin
+    origin: true, // Must match frontend origin
     credentials: true, // Allows cookies/auth headers
   })
 );
-
 
 app.use("/admin", adminRouter);
 app.use("/", memberRouter);
