@@ -1,8 +1,6 @@
 const mongoose = require("mongoose");
-require("dotenv").config();
-
-const mongoose = require("mongoose");
 const seedDataBase = require("./seed");
+require("dotenv").config();
 
 async function connectDB() {
   try {
